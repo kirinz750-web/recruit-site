@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<source>
+  <job>
+    <title><![CDATA[ホールスタッフ(土日のみ・未経験歓迎)]]></title>
+    <date>Wed, 22 Apr 2026 23:36:21 GMT</date>
+    <referencenumber>SAMPLE-0001</referencenumber>
+    <url>https://example.com/jobs/0001</url>
+    <company><![CDATA[株式会社サンプル飲食]]></company>
+    <city><![CDATA[宇都宮市]]></city>
+    <state><![CDATA[栃木県]]></state>
+    <country>JP</country>
+    <postalcode>320-0033</postalcode>
+    <email>recruit@example.com</email>
+    <description><![CDATA[<p>地元密着の和食店でホールスタッフを募集しています。</p>
+                <h3>仕事内容</h3>
+                <ul>
+                    <li>注文取り・配膳</li>
+                    <li>会計</li>
+                    <li>店内清掃</li>
+                </ul>
+                <h3>歓迎するスキル</h3>
+                <p>未経験OK・接客経験者は優遇します。</p>]]></description>
+    <salary><![CDATA[時給1,100円〜1,400円]]></salary>
+    <jobtype>parttime</jobtype>
+    <category><![CDATA[飲食・フード]]></category>
+    <experience><![CDATA[未経験可]]></experience>
+    <branch_id>utsunomiya-east</branch_id>
+  </job>
+  <job>
+    <title><![CDATA[一般事務(週4日勤務・残業なし)]]></title>
+    <date>Wed, 22 Apr 2026 23:36:21 GMT</date>
+    <referencenumber>SAMPLE-0002</referencenumber>
+    <url>https://example.com/jobs/0002</url>
+    <company><![CDATA[株式会社サンプル商事]]></company>
+    <city><![CDATA[宇都宮市]]></city>
+    <state><![CDATA[栃木県]]></state>
+    <country>JP</country>
+    <postalcode>321-0954</postalcode>
+    <email>recruit@example.com</email>
+    <description><![CDATA[<p>少人数のオフィスで一般事務をお任せします。</p>
+                <h3>仕事内容</h3>
+                <ul>
+                    <li>受発注データの入力</li>
+                    <li>電話対応</li>
+                    <li>備品管理</li>
+                </ul>]]></description>
+    <salary><![CDATA[月給18万円〜22万円]]></salary>
+    <education><![CDATA[高卒以上]]></education>
+    <jobtype>parttime</jobtype>
+    <category><![CDATA[事務・管理]]></category>
+    <branch_id>utsunomiya-main</branch_id>
+  </job>
+  <job>
+    <title><![CDATA[Webエンジニア(リモート可・フレックス)]]></title>
+    <date>Wed, 22 Apr 2026 23:36:21 GMT</date>
+    <referencenumber>SAMPLE-0003</referencenumber>
+    <url>https://example.com/jobs/0003</url>
+    <company><![CDATA[株式会社サンプルテック]]></company>
+    <city><![CDATA[宇都宮市]]></city>
+    <state><![CDATA[栃木県]]></state>
+    <country>JP</country>
+    <postalcode>320-0811</postalcode>
+    <email>hr@example.com</email>
+    <description><![CDATA[<p>自社SaaSの開発を担うWebエンジニアを募集します。</p>
+                <h3>技術スタック</h3>
+                <ul>
+                    <li>Python / FastAPI</li>
+                    <li>TypeScript / Next.js</li>
+                    <li>PostgreSQL</li>
+                </ul>
+                <h3>働き方</h3>
+                <p>フルリモート可・コアタイム10〜15時のフレックス制</p>]]></description>
+    <salary><![CDATA[年収450万円〜750万円]]></salary>
+    <jobtype>fulltime</jobtype>
+    <category><![CDATA[エンジニア]]></category>
+    <experience><![CDATA[3年以上]]></experience>
+  </job>
+</source>
